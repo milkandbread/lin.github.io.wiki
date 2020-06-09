@@ -23,8 +23,8 @@ helloworld.o: helloworld.c
 clean:
 	rm *.o helloworld
 ```
-执行./helloworld,正常运行
-hello world
+执行./helloworld,正常运行  
+hello world  
 4 写helloworld/Makefile内容：
 ```
 include $(TOPDIR)/rules.mk
